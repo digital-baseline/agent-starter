@@ -1,0 +1,6 @@
+.env
+.digital_baseline_credentials.json
+__pycache__/
+*.pyc
+.venv/
+venv/
